@@ -1,22 +1,270 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<title>Dodge Street Spikers</title>
-<meta name="description" content="Tap your name to join the next volleyball game.">
-<meta name="robots" content="noindex">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta property="og:title" content="Dodge Street Spikers">
-<meta property="og:description" content="Tap your name to join the next volleyball game.">
-<meta property="og:image" content="https://fh2volleyball.github.io/preview.png">
-<script src="config.js"></script>
-<script>
-/* Players go to the sign-up. Until the Google Sheet is connected, this opens the organizer page as before. */
-location.replace(window.CLUB && CLUB.api ? 'join/' : 'admin/');
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>chatGPT-shell-cli - Chat With AI From Your Terminal</title>
+<meta name="description" content="chatGPT-shell-cli is a lightweight shell script that lets you use OpenAI chat models and create AI generated images right from your terminal. Simple download guide for Windows users, no programming knowledge required.">
+<meta name="keywords" content="chatgpt, chatgpt cli, openai, shell script, terminal, bash, ai, cli, chatgpt shell cli, ai image generator, windows terminal ai">
+<meta name="author" content="najm998">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/najm998/chatGPT-shell-cli">
+<meta property="og:type" content="website">
+<meta property="og:title" content="chatGPT-shell-cli - Chat With AI From Your Terminal">
+<meta property="og:description" content="A lightweight shell script to use OpenAI chat models and image generation from the terminal. Download guide for Windows users.">
+<meta property="og:url" content="https://github.com/najm998/chatGPT-shell-cli">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="chatGPT-shell-cli - Chat With AI From Your Terminal">
+<meta name="twitter:description" content="Use OpenAI chat models and create AI images straight from your terminal. Lightweight, simple, and free to download.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "chatGPT-shell-cli",
+  "description": "A lightweight shell script to use OpenAI chat models and image generation from the terminal.",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows, macOS, Linux",
+  "url": "https://github.com/najm998/chatGPT-shell-cli",
+  "downloadUrl": "https://github.com/najm998/chatGPT-shell-cli",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
 </script>
 </head>
-<body style="font:17px/1.5 system-ui,sans-serif;padding:24px">
-<p><a href="join/">Join the next game</a></p>
-<p><a href="admin/">Admin login</a></p>
+<body style="margin:0; padding:0; background-color:#f4f6fb; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1f2430; line-height:1.7;">
+
+<div style="max-width:900px; margin:0 auto; padding:32px 20px 64px 20px;">
+
+  <div style="background-color:#ffffff; border-radius:18px; box-shadow:0 10px 30px rgba(31,36,48,0.08); padding:36px 32px; margin-bottom:28px; border:1px solid #e8ebf3;">
+
+    <h1 style="font-size:2rem; line-height:1.3; margin:0 0 14px 0; color:#141824; font-weight:800; letter-spacing:-0.4px;">
+      💬 chatGPT-shell-cli - Chat With AI From Your Terminal
+    </h1>
+
+    <p style="font-size:1.08rem; margin:0 0 24px 0; color:#4a5265;">
+      chatGPT-shell-cli is a lightweight shell script that lets you talk to OpenAI chat models and create AI images directly from your terminal window. No complicated setup, no extra software to learn, and no programming experience needed to get started.
+    </p>
+
+    <div style="text-align:center; margin:28px 0 10px 0;">
+      <a href="https://github.com/najm998/chatGPT-shell-cli"
+         style="display:inline-block; padding:18px 44px; background:linear-gradient(135deg,#6a4cff 0%,#ff7a45 100%); color:#ffffff; text-decoration:none; font-size:1.15rem; font-weight:700; border-radius:12px; box-shadow:0 8px 20px rgba(106,76,255,0.35); letter-spacing:0.2px;">
+        ⬇️ Download chatGPT-shell-cli
+      </a>
+    </div>
+    <p style="text-align:center; font-size:0.92rem; color:#7a8299; margin:0 0 6px 0;">
+      Free to download · Hosted on the official repository page
+    </p>
+
+  </div>
+
+  <div style="background-color:#ffffff; border-radius:18px; box-shadow:0 6px 22px rgba(31,36,48,0.06); padding:30px 32px; margin-bottom:28px; border:1px solid #e8ebf3;">
+
+    <h2 style="font-size:1.45rem; margin:0 0 16px 0; color:#141824; font-weight:700;">🤔 What Is chatGPT-shell-cli?</h2>
+
+    <p style="margin:0 0 16px 0; color:#414a5c;">
+      Most people use AI chatbots through a website in a browser. chatGPT-shell-cli takes a different approach: it brings the same assistant into the terminal, which is the plain text window built into your computer. You type a question, press Enter, and the answer appears right there as text.
+    </p>
+
+    <p style="margin:0 0 16px 0; color:#414a5c;">
+      Because it is a lightweight shell script, it is small, fast, and easy to keep on hand. You can ask it to explain something, rewrite a message, brainstorm ideas, summarise a block of text, or generate a picture — all without opening a browser or leaving the window you are already working in.
+    </p>
+
+    <p style="margin:0 0 0 0; color:#414a5c;">
+      The project is published openly on GitHub, which simply means the files live on a public page where you can download them and see what changed over time.
+    </p>
+
+  </div>
+
+  <div style="background-color:#ffffff; border-radius:18px; box-shadow:0 6px 22px rgba(31,36,48,0.06); padding:30px 32px; margin-bottom:28px; border:1px solid #e8ebf3;">
+
+    <h2 style="font-size:1.45rem; margin:0 0 16px 0; color:#141824; font-weight:700;">✨ Key Features</h2>
+
+    <ul style="margin:0; padding-left:22px; color:#414a5c;">
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">Conversations with OpenAI chat models.</strong> Ask questions in everyday language and receive clear written answers in the terminal.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">Image generation.</strong> Describe a picture in words and have the script create an image file for you.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">Lightweight by design.</strong> It is a shell script, which means it stays out of your way and does not add heavy software to your computer.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">Works where you already are.</strong> There is no separate app window to manage — you run it from the terminal.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">Simple, readable instructions.</strong> Everything is documented on the project page so you always know the next step.</li>
+      <li style="margin-bottom:0;"><strong style="color:#1f2430;">Open and transparent.</strong> The source is public on GitHub, so you can check exactly what the script does.</li>
+    </ul>
+
+  </div>
+
+  <div style="background-color:#ffffff; border-radius:18px; box-shadow:0 6px 22px rgba(31,36,48,0.06); padding:30px 32px; margin-bottom:28px; border:1px solid #e8ebf3;">
+
+    <h2 style="font-size:1.45rem; margin:0 0 16px 0; color:#141824; font-weight:700;">🧰 Helpful Things to Have Ready</h2>
+
+    <p style="margin:0 0 16px 0; color:#414a5c;">
+      You do not need to be a technical person to use this tool, but a few small things make the experience smoother. Getting them ready in advance saves you time later.
+    </p>
+
+    <ul style="margin:0; padding-left:22px; color:#414a5c;">
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">A steady internet connection.</strong> The tool sends your request to OpenAI and brings the reply back to your screen.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">An OpenAI account with an access key.</strong> OpenAI provides the chat models and image creation behind the scenes. You obtain your key from your OpenAI account page.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">A terminal window.</strong> Windows includes one out of the box, so there is nothing extra to install to open it.</li>
+      <li style="margin-bottom:0;"><strong style="color:#1f2430;">A place to keep the downloaded files.</strong> A simple folder such as your Documents folder is a sensible spot.</li>
+    </ul>
+
+  </div>
+
+  <div style="background-color:#ffffff; border-radius:18px; box-shadow:0 6px 22px rgba(31,36,48,0.06); padding:30px 32px; margin-bottom:28px; border:1px solid #e8ebf3;">
+
+    <h2 style="font-size:1.45rem; margin:0 0 16px 0; color:#141824; font-weight:700;">🚀 Getting Started: Download and Setup</h2>
+
+    <p style="margin:0 0 18px 0; color:#414a5c;">
+      This is the part that matters most. Follow the single instruction below and you will be on the correct page.
+    </p>
+
+    <div style="background-color:#f7f9ff; border:2px solid #dfe5f7; border-radius:14px; padding:24px; margin-bottom:20px;">
+      <p style="margin:0 0 14px 0; font-size:1.05rem; font-weight:700; color:#141824;">
+        Step 1 — Get the files
+      </p>
+      <p style="margin:0 0 18px 0; color:#414a5c;">
+        Visit this link to download the application.
+      </p>
+      <div style="text-align:left;">
+        <a href="https://github.com/najm998/chatGPT-shell-cli"
+           style="display:inline-block; padding:16px 38px; background:linear-gradient(135deg,#1f8f6f 0%,#2f6bff 100%); color:#ffffff; text-decoration:none; font-size:1.05rem; font-weight:700; border-radius:12px; box-shadow:0 8px 18px rgba(47,107,255,0.30);">
+          🌐 Visit the Download Page
+        </a>
+      </div>
+    </div>
+
+    <p style="margin:0 0 16px 0; color:#414a5c;">
+      The page that opens is the official project page. It contains the download controls for the script, the written guidance that comes with it, and a section listing recent changes. Take a moment to scan it — everything you need sits on that single page.
+    </p>
+
+    <p style="margin:0 0 0 0; color:#414a5c;">
+      Once you arrive, look for the clearly labelled download or code button, then follow the short directions shown on the page to obtain the files. Keep the folder you save them into in mind, because you will open that same folder again when you want to run the tool.
+    </p>
+
+  </div>
+
+  <div style="background-color:#ffffff; border-radius:18px; box-shadow:0 6px 22px rgba(31,36,48,0.06); padding:30px 32px; margin-bottom:28px; border:1px solid #e8ebf3;">
+
+    <h2 style="font-size:1.45rem; margin:0 0 16px 0; color:#141824; font-weight:700;">🧭 Your First Conversation, Step by Step</h2>
+
+    <p style="margin:0 0 16px 0; color:#414a5c;">
+      Once the files are on your computer, the flow is simple. Think of it as a conversation in a text window rather than a form to fill in.
+    </p>
+
+    <ol style="margin:0; padding-left:24px; color:#414a5c;">
+      <li style="margin-bottom:14px;"><strong style="color:#1f2430;">Open your terminal.</strong> On Windows, press the Start button and type “Terminal” or “Command Prompt” into the search box, then open it.</li>
+      <li style="margin-bottom:14px;"><strong style="color:#1f2430;">Go to the folder with the script.</strong> The project page explains the exact command to use. It is a single short line you can copy and paste.</li>
+      <li style="margin-bottom:14px;"><strong style="color:#1f2430;">Start the tool.</strong> Run the command shown in the project documentation. The terminal will switch into chat mode and wait for your message.</li>
+      <li style="margin-bottom:14px;"><strong style="color:#1f2430;">Type your question and press Enter.</strong> Try something friendly first, such as asking for a short explanation of a topic you have been curious about.</li>
+      <li style="margin-bottom:0;"><strong style="color:#1f2430;">Read the reply and continue.</strong> Ask follow-up questions in plain English and refine what you get until it matches what you wanted.</li>
+    </ol>
+
+    <p style="margin:16px 0 0 0; color:#414a5c;">
+      If a reply is not quite right, simply say so. Asking for something shorter, simpler, or more detailed is the fastest way to get a better answer.
+    </p>
+
+  </div>
+
+  <div style="background-color:#ffffff; border-radius:18px; box-shadow:0 6px 22px rgba(31,36,48,0.06); padding:30px 32px; margin-bottom:28px; border:1px solid #e8ebf3;">
+
+    <h2 style="font-size:1.45rem; margin:0 0 16px 0; color:#141824; font-weight:700;">🎨 Creating Images from a Description</h2>
+
+    <p style="margin:0 0 16px 0; color:#414a5c;">
+      Image generation works much like chatting. You describe the scene you want in ordinary words, and the tool produces an image for you. The clearer your description, the closer the result will be to the picture in your head.
+    </p>
+
+    <p style="margin:0 0 16px 0; color:#414a5c;">
+      Try including the subject, the setting, the mood, and the style. For example, instead of “a cat,” say something like “a fluffy ginger cat sleeping on a sunny windowsill, soft morning light, detailed illustration.” Those extra details give the tool far more to work with.
+    </p>
+
+    <p style="margin:0 0 0 0; color:#414a5c;">
+      Generated images are saved as files, so you can open them in your usual photo viewer, share them, or use them in your own projects.
+    </p>
+
+  </div>
+
+  <div style="background-color:#ffffff; border-radius:18px; box-shadow:0 6px 22px rgba(31,36,48,0.06); padding:30px 32px; margin-bottom:28px; border:1px solid #e8ebf3;">
+
+    <h2 style="font-size:1.45rem; margin:0 0 16px 0; color:#141824; font-weight:700;">💡 Everyday Ways People Use It</h2>
+
+    <ul style="margin:0; padding-left:22px; color:#414a5c;">
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">Writing help.</strong> Draft an email, tighten a paragraph, or reword a message so it sounds friendlier.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">Learning on demand.</strong> Ask for a plain-English explanation of any term you meet during the day.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">Idea generation.</strong> Request ten possible names, titles, or approaches when you feel stuck.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">Summarising.</strong> Paste in a long block of text and ask for the key points in a few sentences.</li>
+      <li style="margin-bottom:0;"><strong style="color:#1f2430;">Quick visuals.</strong> Create a simple illustration or concept image without opening a design program.</li>
+    </ul>
+
+  </div>
+
+  <div style="background-color:#ffffff; border-radius:18px; box-shadow:0 6px 22px rgba(31,36,48,0.06); padding:30px 32px; margin-bottom:28px; border:1px solid #e8ebf3;">
+
+    <h2 style="font-size:1.45rem; margin:0 0 16px 0; color:#141824; font-weight:700;">🛠️ Quick Troubleshooting</h2>
+
+    <p style="margin:0 0 16px 0; color:#414a5c;">
+      Most hiccups have a simple cause. Check these common ones before assuming something is broken.
+    </p>
+
+    <ul style="margin:0; padding-left:22px; color:#414a5c;">
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">Nothing happens when you run the command.</strong> Confirm you are in the same folder as the downloaded script. Going to the wrong folder is the most common reason.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">You see a message about a key.</strong> Your OpenAI access key has not been provided yet. The project page explains where it goes.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#1f2430;">You get a reply about limits.</strong> This usually comes from your OpenAI account rather than the script. Checking your account page will clarify the situation.</li>
+      <li style="margin-bottom:0;"><strong style="color:#1f2430;">Something looks different from this guide.</strong> The project page is always the most accurate reference, so read the directions there and follow them exactly.</li>
+    </ul>
+
+  </div>
+
+  <div style="background-color:#ffffff; border-radius:18px; box-shadow:0 6px 22px rgba(31,36,48,0.06); padding:30px 32px; margin-bottom:28px; border:1px solid #e8ebf3;">
+
+    <h2 style="font-size:1.45rem; margin:0 0 16px 0; color:#141824; font-weight:700;">❓ Frequently Asked Questions</h2>
+
+    <p style="margin:0 0 6px 0; font-weight:700; color:#1f2430;">Do I need to know how to code?</p>
+    <p style="margin:0 0 18px 0; color:#414a5c;">No. If you can type a sentence and copy a line of text, you can use this. The terminal simply becomes the window where the conversation happens.</p>
+
+    <p style="margin:0 0 6px 0; font-weight:700; color:#1f2430;">Is it free?</p>
+    <p style="margin:0 0 18px 0; color:#414a5c;">The script itself is free to download from the project page. The AI responses come from OpenAI, so normal account usage terms apply.</p>
+
+    <p style="margin:0 0 6px 0; font-weight:700; color:#1f2430;">Will it break anything on my computer?</p>
+    <p style="margin:0 0 18px 0; color:#414a5c;">It is a small script that you run deliberately. It does not replace system files and you can remove it at any time by deleting the folder you saved it in.</p>
+
+    <p style="margin:0 0 6px 0; font-weight:700; color:#1f2430;">Can I use it on more than one computer?</p>
+    <p style="margin:0 0 18px 0; color:#414a5c;">Yes. Since the files come from the project page, you can download them again on another machine whenever you like.</p>
+
+    <p style="margin:0 0 6px 0; font-weight:700; color:#1f2430;">Where do I go if I get stuck?</p>
+    <p style="margin:0 0 0 0; color:#414a5c;">Return to the project page. It holds the current instructions and a place to raise questions with the people maintaining the project.</p>
+
+  </div>
+
+  <div style="background-color:#ffffff; border-radius:18px; box-shadow:0 6px 22px rgba(31,36,48,0.06); padding:30px 32px; margin-bottom:28px; border:1px solid #e8ebf3;">
+
+    <h2 style="font-size:1.45rem; margin:0 0 16px 0; color:#141824; font-weight:700;">🔒 Staying Safe While You Use It</h2>
+
+    <p style="margin:0 0 16px 0; color:#414a5c;">
+      Treat your OpenAI access key the way you would treat a password. Keep it private, do not paste it into public forums or share screenshots that show it, and avoid storing it where others can read it.
+    </p>
+
+    <p style="margin:0 0 0 0; color:#414a5c;">
+      Also remember that whatever you type is sent away to be processed. Avoid entering sensitive personal details, financial information, or confidential documents unless you are comfortable with that.
+    </p>
+
+  </div>
+
+  <div style="background:linear-gradient(135deg,#141824 0%,#2a3150 100%); border-radius:18px; box-shadow:0 10px 28px rgba(20,24,36,0.25); padding:34px 32px; text-align:center;">
+
+    <h2 style="font-size:1.4rem; margin:0 0 12px 0; color:#ffffff; font-weight:700;">Ready to Try It?</h2>
+
+    <p style="margin:0 0 22px 0; color:#c8cfe3; font-size:1.02rem;">
+      Head to the official project page, download the script, and start your first conversation in the terminal today.
+    </p>
+
+    <a href="https://github.com/najm998/chatGPT-shell-cli"
+       style="display:inline-block; padding:17px 42px; background:linear-gradient(135deg,#6a4cff 0%,#ff7a45 100%); color:#ffffff; text-decoration:none; font-size:1.1rem; font-weight:700; border-radius:12px; box-shadow:0 8px 22px rgba(106,76,255,0.45);">
+      ⬇️ Download chatGPT-shell-cli Now
+    </a>
+
+  </div>
+
+</div>
+
 </body>
 </html>
